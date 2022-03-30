@@ -1,7 +1,23 @@
 Welcome to the yaskawa_hc10_showcase wiki!
 
 # About
+### INTERNSHIP
+Toward a collaborative demonstration platform for S.MART AIP-PRIMECA Occitanie
 
+### TUTORS
+Vincent Bonnet <vincent.bonnet@laas.fr>, Michel Taix <michel.taix@laas.fr>
+
+### DESCRIPTION
+Drilling is a very important part of the assembly of an aircraft as it involves ten of thousand holes for a single plane.
+It is usually accomplished manually by an operator that uses a hand drill to drill a hole. Even if it is highly flexible, manual assembly suffers in terms of quality, repeatability, and speed. Moreover, musculo-squelettal disorders are observed for the operators that are performing such difficult tasks. Thus, aircraft manufacturers are nowadays trying to develop a collaborative approach between a human and a robot to improve task efficiency while keeping the skills and the flexibility brought by the operator. The spread of new collaborative robotics applications is highly linked to the improvement of human-robot physical interactions in unknown environments. For those, an efficient dynamics controller, force or torque controller, is of crucial importance [1]. Dynamics controllers are based on the dynamics model of the robot. To perform correctly, such controllers require an accurate estimate of Segments Inertial Parameters (SIP). SIP refers to the mass, the 3D center of mass (CoM) and the six elements of the inertia matrix of each segment of a mechanical structure.
+
+In robotics, SIP are usually extracted from CAD data. However, CAD data do not take into account cabling, covers, glued components, or the several, sometimes daily, modifications of the end-effector of a multipurpose manipulator. Therefore during the last decades, several groups have developed methods to identify the dynamics of all kinds of robots [2]. Once the SIP are identified the new parameters can be used in a dynamics controller such as the computed-torque method and/or in simulation for planning an interaction task. In this context, we would like to work toward a collaborative demonstration platform for S.MART AIP-PRIMECA Occitanie.
+
+Specifically, the steps of this project are:
+
+- [ ] To create the dynamics model and the simulation environment of the collaborative robot Yaskawa using Pinocchio library (https://github.com/stack-of-tasks/pinocchio)
+- [ ] To implement in Python an identification pipeline to estimate the SIP of the robot and of its end-effector. To perform the experiments on the real robot.
+- [ ] To implement in ROS a computed torque controller and an impedance controller [3] and to assess their performance for a simple drilling task.
 
 # Setup & Installation
 
