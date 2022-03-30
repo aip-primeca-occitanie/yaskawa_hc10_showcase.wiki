@@ -4,6 +4,8 @@ Welcome to the yaskawa_hc10_showcase wiki!
 ### INTERNSHIP
 Toward a collaborative demonstration platform for S.MART AIP-PRIMECA Occitanie
 
+Based on the [project of M2 students of the "Université Paul-Sabatier"](https://github.com/corentinberge/project_M2) 
+
 ### TUTORS
 Vincent Bonnet <vincent.bonnet@laas.fr>, Michel Taix <michel.taix@laas.fr>
 
