@@ -1,15 +1,15 @@
 Welcome to the yaskawa_hc10_showcase wiki!
 
 # About
-### INTERNSHIP
+### Internship
 Toward a collaborative demonstration platform for S.MART AIP-PRIMECA Occitanie
 
 Based on the [project of M2 students of the "Université Paul-Sabatier"](https://github.com/corentinberge/project_M2) 
 
-### TUTORS
+### Tutors
 Vincent Bonnet <vincent.bonnet@laas.fr>, Michel Taix <michel.taix@laas.fr>
 
-### DESCRIPTION
+### Description
 Drilling is a very important part of the assembly of an aircraft as it involves ten of thousand holes for a single plane.
 It is usually accomplished manually by an operator that uses a hand drill to drill a hole. Even if it is highly flexible, manual assembly suffers in terms of quality, repeatability, and speed. Moreover, musculo-squelettal disorders are observed for the operators that are performing such difficult tasks. Thus, aircraft manufacturers are nowadays trying to develop a collaborative approach between a human and a robot to improve task efficiency while keeping the skills and the flexibility brought by the operator. The spread of new collaborative robotics applications is highly linked to the improvement of human-robot physical interactions in unknown environments. For those, an efficient dynamics controller, force or torque controller, is of crucial importance [1]. Dynamics controllers are based on the dynamics model of the robot. To perform correctly, such controllers require an accurate estimate of Segments Inertial Parameters (SIP). SIP refers to the mass, the 3D center of mass (CoM) and the six elements of the inertia matrix of each segment of a mechanical structure.
 
@@ -23,5 +23,10 @@ Specifically, the steps of this project are:
 
 # Setup & Installation
 
+## ROS
+
+## Moveit
+
+## Motoman
 
 # Exemples
