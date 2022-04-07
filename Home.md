@@ -94,11 +94,13 @@ rosservice call /read_mregister "address: 1O" #Least Significant Bit (LSB)
 rosservice call /read_mregister "address: 11" #Most Significant Bit (MSB)
 ```
 since the messages are coded in hexadecimal, we then need to apply a conversion to read the value in decimal units:
-```
-decimal = LSB + MSB*(16e4 + 1) #the LSB ranges from 0 (#0000) to 16e4 (#FFFF), thus the MSB unit is in (16e4 + 1)
+```python
+# the LSB ranges from 0 (#0000) to 16e4 (#FFFF)
+# thus the MSB unit is in (16e4 + 1)
+decimal = LSB + MSB*(16e4 + 1)
 ```
 then apply a factor 1e-4 to get the angle in degree:
-```
+```python
 degree = decimal*1e-4
 ```
 
