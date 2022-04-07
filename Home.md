@@ -69,7 +69,7 @@ to launch a simulation in Rviz connected to the real robot. Refer to [Wiki/Examp
 
 ### ...via rosservice
 
-to use the rosservice, the node of io_relay must be active. This node is activated when [launching MoveIt](#...with_rtc), but it is also possible to directly launch the node with:
+to use the rosservice, the node of io_relay must be active. This node is activated when [launching MoveIt with real-time control](#...with_rtc), but it is also possible to directly launch the node with:
 ```
 roslaunch motoman_driver io_relay.launch robot_ip:=192.168.1.40 use_bswap:=false
 ```
