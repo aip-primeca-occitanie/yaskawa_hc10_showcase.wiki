@@ -67,6 +67,8 @@ to launch a simulation in Rviz connected to the real robot. Refer to [Wiki/Examp
 
 ## IO_relay
 
+IO_relay is the node in [/motoman_driver](https://github.com/ros-industrial/motoman/blob/kinetic-devel/motoman_driver/src/io_relay.cpp) which do the read and write operations in the registers of the robot.
+
 ### ...via rosservice
 
 to use the rosservice, the node of io_relay must be active. This node is activated when [launching MoveIt with real-time control](#...with_rtc), but it is also possible to directly launch the node with:
@@ -101,6 +103,8 @@ degree = decimal*1e-4
 ```
 
 ### ...via io_relay_node
+
+All the functions it uses are protected, thus either choose to modify the io_relay.cpp directly to add you own application in the class or create a subclass. For this showcase, I added public functions in the class to execute my applications.
 
 # Annexes
 
