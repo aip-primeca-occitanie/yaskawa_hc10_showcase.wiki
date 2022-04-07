@@ -23,6 +23,8 @@ Specifically, the steps of this project are:
 
 # Setup & Installation
 
+## Pinocchio
+
 ## ROS
 
 ## Moveit
@@ -32,6 +34,8 @@ Specifically, the steps of this project are:
 ## Pilz
 
 # Examples
+
+## Pinocchio Simulation
 
 ## MoveIt
 
@@ -58,3 +62,9 @@ type: `roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192
 ### ...via rosservice
 
 ### ...via io_relay_node
+
+# Annexes
+
+## Pinocchio
+
+## Motoman
