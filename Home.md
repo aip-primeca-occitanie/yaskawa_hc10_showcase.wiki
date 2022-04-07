@@ -27,7 +27,7 @@ Specifically, the steps of this project are:
 
 ## ROS
 
-## Moveit
+## MoveIt
 
 ## Motoman
 
@@ -37,7 +37,7 @@ Specifically, the steps of this project are:
 
 ## Pinocchio Simulation
 
-## MoveIt
+## <a name="exampleMoveIt"></a>MoveIt
 
 MoveIt is a _ROS package_ which allows us to control the robot trough a UI in Rviz.
 
@@ -45,7 +45,11 @@ MoveIt is a _ROS package_ which allows us to control the robot trough a UI in Rv
 
 ### <a name="...in_simulation"></a>...in simulation
 
-by typing the command: `roslaunch hc10_ros simulation_moveit_rviz.launch`, you should obtain the following setup in Rviz.
+by typing the command:
+```
+roslaunch hc10_ros simulation_moveit_rviz.launch
+```
+you should obtain the following setup in Rviz.
 
 ![temp1](https://user-images.githubusercontent.com/16424263/162181106-49caacb4-a0e8-4b12-a979-ca922bf00b66.png)
 
@@ -55,11 +59,26 @@ by typing the command: `roslaunch hc10_ros simulation_moveit_rviz.launch`, you s
 
 ### ...with real-time control
 
-type: `roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000`, (adapt the parameters if necessary) to launch a simulation in Rviz connected to the real robot. Refer to [Wiki/Examples/MoveIt/...in simulation](#...in_simulation) for additional informations on the setup
+type (adapt the parameters if necessary): 
+```roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000```
+to launch a simulation in Rviz connected to the real robot. Refer to [Wiki/Examples/MoveIt/...in simulation](#...in_simulation) for additional informations on the UI.
 
 ## IO_relay
 
 ### ...via rosservice
+
+to use the rosservice, the node of io_relay must be active. This node is activated when [launching MoveIt](#exampleMoveIt), but it is also possible to directly launch the node with:
+```
+roslaunch motoman_driver io_relay.launch robot_ip:=192.168.1.40 use_bswap:=false
+```
+```
+rosservice call /read_group_io
+rosservice call /read_mregister
+rosservice call /read_single_io
+rosservice call /write_group_io
+rosservice call /write_mregister
+rosservice call /write_single_io
+```
 
 ### ...via io_relay_node
 
