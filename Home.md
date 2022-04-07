@@ -45,6 +45,9 @@ by typing the command: `roslaunch hc10_ros simulation_moveit_rviz.launch`, you s
 
 ![temp1](https://user-images.githubusercontent.com/16424263/162181106-49caacb4-a0e8-4b12-a979-ca922bf00b66.png)
 
+- (RED) Start by choosing the start state and the goal to generate a trajectory.
+- (ORANGE) Verify the options of the the trajectory
+- (GREEN) 'Plan' will compute a trajectory using the start, goal and options. This trajectory in __RANDOM__ at each planning, if you want a well defined trajectory look at [Pilz](https://ros-planning.github.io/moveit_tutorials/doc/pilz_industrial_motion_planner/pilz_industrial_motion_planner.html), an additional package of MoveIt.
 
 ### ...with real-time control
 
