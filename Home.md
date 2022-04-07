@@ -55,12 +55,14 @@ you should obtain the following setup in Rviz.
 
 - ![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+) Start by choosing the start state and the goal to generate a trajectory.
 - ![#ff7f00](https://via.placeholder.com/15/ff7f00/000000?text=+) Verify the options of the the trajectory
-- ![#00ff00](https://via.placeholder.com/15/00ff00/000000?text=+) 'Plan' will compute a trajectory using the start, goal and options. This trajectory in __RANDOM__ at each planning, if you want a well defined trajectory look at [Pilz](https://ros-planning.github.io/moveit_tutorials/doc/pilz_industrial_motion_planner/pilz_industrial_motion_planner.html), an additional package of MoveIt.
+- ![#00ff00](https://via.placeholder.com/15/00ff00/000000?text=+) 'Plan' will compute a trajectory using the start, goal and options. This trajectory in __RANDOM__ at each planning (locally-optimal path planning), if you want a well defined trajectory look at [Pilz](https://ros-planning.github.io/moveit_tutorials/doc/pilz_industrial_motion_planner/pilz_industrial_motion_planner.html), an additional package of MoveIt.
 
 ### ...with real-time control
 
 type (adapt the parameters if necessary): 
-```roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000```
+```
+roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000
+```
 to launch a simulation in Rviz connected to the real robot. Refer to [Wiki/Examples/MoveIt/...in simulation](#...in_simulation) for additional informations on the UI.
 
 ## IO_relay
@@ -71,6 +73,7 @@ to use the rosservice, the node of io_relay must be active. This node is activat
 ```
 roslaunch motoman_driver io_relay.launch robot_ip:=192.168.1.40 use_bswap:=false
 ```
+then the following services are able to be called:
 ```
 rosservice call /read_group_io
 rosservice call /read_mregister
@@ -79,6 +82,7 @@ rosservice call /write_group_io
 rosservice call /write_mregister
 rosservice call /write_single_io
 ```
+:information_source: _press __tab__ at the end of the rosservice to get a template of the expected message_ :wink:.
 
 ### ...via io_relay_node
 
