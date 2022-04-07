@@ -17,9 +17,13 @@ In robotics, SIP are usually extracted from CAD data. However, CAD data do not t
 
 Specifically, the steps of this project are:
 
-- [ ] To create the dynamics model and the simulation environment of the collaborative robot Yaskawa using Pinocchio library (https://github.com/stack-of-tasks/pinocchio)
+- [x] To create the dynamics model and the simulation environment of the collaborative robot Yaskawa using Pinocchio library (https://github.com/stack-of-tasks/pinocchio)
 - [ ] To implement in Python an identification pipeline to estimate the SIP of the robot and of its end-effector. To perform the experiments on the real robot.
 - [ ] To implement in ROS a computed torque controller and an impedance controller [3] and to assess their performance for a simple drilling task.
+
+```markdown
+#TODO rework the steps of the projects accounting the new infos on what is possible or not.
+```
 
 # Setup & Installation
 
