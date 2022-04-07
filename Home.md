@@ -88,7 +88,7 @@ rosservice call /write_group_io
 rosservice call /write_mregister
 rosservice call /write_single_io
 ```
-:information_source: _press __tab__ at the end of the rosservice to get a template of the expected message_ :wink:.
+> :information_source: _press __tab__ at the end of the rosservice to get a template of the expected message_ :wink:.
 
 For more information about reading in the registers, please refer to [Annexe 5 of Mrs PEREZ's report](https://github.com/aip-primeca-occitanie/ROS-industriel/blob/ros_noetic/Ros%20Yaskawa/Rapport%20de%20stage%20-%20Mme.%20PEREZ%20-%20Github.pdf).
 
