@@ -106,6 +106,10 @@ degree = decimal*1e-4
 
 All the functions it uses are protected, thus either choose to modify the io_relay.cpp directly to add you own application in the class or create a subclass. For this showcase, I added public functions in the class to execute my applications.
 
+```markdown
+#TODO add a link to the modified io_relay.cpp and quickly explain the code if not commented
+```
+
 # Annexes
 
 ## Pinocchio
