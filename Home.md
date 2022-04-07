@@ -37,7 +37,7 @@ Specifically, the steps of this project are:
 
 ## Pinocchio Simulation
 
-## <a name="exampleMoveIt"></a>MoveIt
+## MoveIt
 
 MoveIt is a _ROS package_ which allows us to control the robot trough a UI in Rviz.
 
@@ -57,7 +57,7 @@ you should obtain the following setup in Rviz.
 - ![#ff7f00](https://via.placeholder.com/15/ff7f00/000000?text=+) Verify the options of the the trajectory
 - ![#00ff00](https://via.placeholder.com/15/00ff00/000000?text=+) 'Plan' will compute a trajectory using the start, goal and options. This trajectory in __RANDOM__ at each planning (locally-optimal path planning), if you want a well defined trajectory look at [Pilz](https://ros-planning.github.io/moveit_tutorials/doc/pilz_industrial_motion_planner/pilz_industrial_motion_planner.html), an additional package of MoveIt.
 
-### ...with real-time control
+### <a name="...with_rtc"></a>...with real-time control
 
 type (adapt the parameters if necessary): 
 ```
@@ -69,7 +69,7 @@ to launch a simulation in Rviz connected to the real robot. Refer to [Wiki/Examp
 
 ### ...via rosservice
 
-to use the rosservice, the node of io_relay must be active. This node is activated when [launching MoveIt](#exampleMoveIt), but it is also possible to directly launch the node with:
+to use the rosservice, the node of io_relay must be active. This node is activated when [launching MoveIt](#...with_rtc), but it is also possible to directly launch the node with:
 ```
 roslaunch motoman_driver io_relay.launch robot_ip:=192.168.1.40 use_bswap:=false
 ```
