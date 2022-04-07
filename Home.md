@@ -4,7 +4,7 @@ Welcome to the yaskawa_hc10_showcase wiki!
 ### Internship
 _Toward a collaborative demonstration platform for S.MART AIP-PRIMECA Occitanie_
 
-Based on the [project of M2 students of the "Université Paul-Sabatier"](https://github.com/corentinberge/project_M2) 
+Based on the [project of M2 students of the "Université Paul-Sabatier"](https://github.com/corentinberge/project_M2) and the [internship of Mrs Perez on the hc10 of Yaskawa](https://github.com/aip-primeca-occitanie/ROS-industriel/tree/ros_noetic/Ros%20Yaskawa) ([code here](https://github.com/aip-primeca-occitanie/ros_yaskawa_hc10))
 
 ### Tutors
 Vincent Bonnet <vincent.bonnet@laas.fr>, Michel Taix <michel.taix@laas.fr>
