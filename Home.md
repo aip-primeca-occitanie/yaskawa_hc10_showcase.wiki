@@ -84,6 +84,18 @@ rosservice call /write_single_io
 ```
 :information_source: _press __tab__ at the end of the rosservice to get a template of the expected message_ :wink:.
 
+For more information about reading in the registers, please refer to [Annexe 5 of Mrs PEREZ](https://github.com/aip-primeca-occitanie/ROS-industriel/blob/ros_noetic/Ros%20Yaskawa/Rapport%20de%20stage%20-%20Mme.%20PEREZ%20-%20Github.pdf).
+
+For example, to access the position of the joint_S of the robot, you need to call the two M-registers:
+```
+rosservice call /read_mregister "address: 1O" #Least Significant Bit (LSB)
+rosservice call /read_mregister "address: 11" #Most Significant Bit (MSB)
+```
+since the messages are coded in hexadecimal, we then need to apply a conversion to read the value in decimal units:
+```
+decimal = LSB + MSB*(16e4 + 1) #the LSB ranges from 0 (#0000) to 16e4 (#FFFF), thus the MSB unit is in (16e4 + 1)
+```
+
 ### ...via io_relay_node
 
 # Annexes
