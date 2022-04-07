@@ -95,7 +95,10 @@ since the messages are coded in hexadecimal, we then need to apply a conversion 
 ```
 decimal = LSB + MSB*(16e4 + 1) #the LSB ranges from 0 (#0000) to 16e4 (#FFFF), thus the MSB unit is in (16e4 + 1)
 ```
-then apply a factor 1e-4 to get the angle in degree.
+then apply a factor 1e-4 to get the angle in degree:
+```
+degree = decimal*1e-4
+```
 
 ### ...via io_relay_node
 
