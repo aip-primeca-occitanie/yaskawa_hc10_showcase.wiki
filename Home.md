@@ -37,6 +37,8 @@ Specifically, the steps of this project are:
 
 MoveIt is a _ROS package_ which allows us to control the robot trough a UI in Rviz.
 
+[MoveIt Setup Assitant](http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html) was used to create the launch, config and urdf files needed to work with the hc10.
+
 ### ...in simulation
 
 `roslaunch hc10_ros simulation_moveit_rviz.launch`
