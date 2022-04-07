@@ -39,13 +39,16 @@ MoveIt is a _ROS package_ which allows us to control the robot trough a UI in Rv
 
 [MoveIt Setup Assitant](http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html) was used to create the launch, config and urdf files needed to work with the hc10.
 
-### ...in simulation
+### <a name="...in_simulation"></a>...in simulation
 
-`roslaunch hc10_ros simulation_moveit_rviz.launch`
+by typing the command: `roslaunch hc10_ros simulation_moveit_rviz.launch`, you should obtain the following setup in Rviz.
+
+![temp1](https://user-images.githubusercontent.com/16424263/162181106-49caacb4-a0e8-4b12-a979-ca922bf00b66.png)
+
 
 ### ...with real-time control
 
-`roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000`
+type: `roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000`, (adapt the parameters if necessary) to launch a simulation in Rviz connected to the real robot. Refer to [MoveIt in simulation](#...in_simulation)
 
 ## IO_relay
 
