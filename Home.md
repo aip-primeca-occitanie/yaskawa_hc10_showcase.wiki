@@ -33,7 +33,9 @@ Specifically, the steps of this project are:
 
 # Examples
 
-## MoveIt 
+## MoveIt
+
+MoveIt is a _ROS package_ which allows us to control the robot trough a UI in Rviz.
 
 ### ...in simulation
 
@@ -45,6 +47,6 @@ Specifically, the steps of this project are:
 
 ## IO_relay
 
-### via rosservice
+### ...via rosservice
 
-### via io_relay_node
+### ...via io_relay_node
