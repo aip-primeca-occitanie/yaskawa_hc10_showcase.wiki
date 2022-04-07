@@ -51,7 +51,7 @@ by typing the command: `roslaunch hc10_ros simulation_moveit_rviz.launch`, you s
 
 ### ...with real-time control
 
-type: `roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000`, (adapt the parameters if necessary) to launch a simulation in Rviz connected to the real robot. Refer to [MoveIt in simulation](#...in_simulation)
+type: `roslaunch hc10_ros simulation_moveit_rviz.launch sim:=false robot_ip:=192.168.1.40 controller:=yrc1000`, (adapt the parameters if necessary) to launch a simulation in Rviz connected to the real robot. Refer to [Wiki/Examples/MoveIt/...in simulation](#...in_simulation) for additional informations on the setup
 
 ## IO_relay
 
