@@ -122,5 +122,5 @@ All the functions it uses are protected, thus either choose to modify the io_rel
 
 ## Motoman
 
-documentation of the used messages to send instructions to the robot:
+#### Documentation of the used messages to send instructions to the robot:
 [M2092-MotoRos-EDS_v1.2.0.pdf](https://github.com/aip-primeca-occitanie/yaskawa_hc10_showcase/files/8449770/M2092-MotoRos-EDS_v1.2.0.pdf)
