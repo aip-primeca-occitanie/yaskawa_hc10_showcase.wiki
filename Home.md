@@ -124,9 +124,3 @@ All the functions it uses are protected, thus either choose to modify the io_rel
 ## Pinocchio
 
 ## Motoman
-
-#### Documentation of the used messages to send instructions to the robot:
-[M2092-MotoRos-EDS_v1.2.0.pdf](https://github.com/aip-primeca-occitanie/yaskawa_hc10_showcase/files/8449770/M2092-MotoRos-EDS_v1.2.0.pdf)
-
-#### Documentation of the program system of Yaskawa
-[FA_031_Programme_Système.pdf](https://yaskawa.sharefile.eu/share/view/s9fbc181dfde14a6da8f25337447c8a3f)
