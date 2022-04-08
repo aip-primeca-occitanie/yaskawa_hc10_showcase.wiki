@@ -27,15 +27,18 @@ Specifically, the steps of this project are:
 
 # Setup & Installation
 
-## Pinocchio
+### [Pinocchio](https://github.com/stack-of-tasks/pinocchio)
 
-## ROS
+### [ROS](http://wiki.ros.org/ROS/Tutorials)
+> /!\ ROS::Noetic is used, in the future ROS2 will replace Noetic /!\
 
-## MoveIt
+### [MoveIt](https://ros-planning.github.io/moveit_tutorials/)
 
-## Motoman
+### [Motoman](https://github.com/ros-industrial/motoman)
+> /!\ not all the packages are necessary for our application /!\
 
-## Pilz
+### [Pilz](http://wiki.ros.org/pilz_robots/Tutorials)
+> /!\ partially updated to take into account the latest version /!\
 
 # Examples
 
