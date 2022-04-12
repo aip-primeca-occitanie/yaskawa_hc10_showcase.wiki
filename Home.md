@@ -32,13 +32,14 @@ Specifically, the steps of this project are:
 ### [ROS](http://wiki.ros.org/ROS/Tutorials)
 > /!\ ROS::Noetic is used, in the future ROS2 will replace Noetic /!\
 
-### [MoveIt](https://ros-planning.github.io/moveit_tutorials/) ([install](https://moveit.ros.org/install/source/))
+### [MoveIt](https://ros-planning.github.io/moveit_tutorials/)
+> /!\ to [install the source](https://moveit.ros.org/install/source/) /!\
 
 ### [Motoman](https://github.com/ros-industrial/motoman)
 > /!\ not all the packages are necessary for our application /!\
 
 ### [Pilz](http://wiki.ros.org/pilz_robots/Tutorials)
-> /!\ partially updated to take into account the latest version /!\
+> /!\ partially updated the ros tutorial to take into account the latest version /!\
 
 # Examples
 
