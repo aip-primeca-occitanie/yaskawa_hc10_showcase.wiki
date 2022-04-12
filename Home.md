@@ -32,7 +32,7 @@ Specifically, the steps of this project are:
 ### [ROS](http://wiki.ros.org/ROS/Tutorials)
 > /!\ ROS::Noetic is used, in the future ROS2 will replace Noetic /!\
 
-### [MoveIt](https://ros-planning.github.io/moveit_tutorials/)
+### [MoveIt](https://ros-planning.github.io/moveit_tutorials/) ([install](https://moveit.ros.org/install/source/))
 
 ### [Motoman](https://github.com/ros-industrial/motoman)
 > /!\ not all the packages are necessary for our application /!\
