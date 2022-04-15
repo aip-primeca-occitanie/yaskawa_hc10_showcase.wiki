@@ -6,3 +6,5 @@
   (the button bellow the controller must be half-pressed)
 - Set FUNCTION DISABLE MODE back to OFF.
 ```
+
+# Modify the working space
